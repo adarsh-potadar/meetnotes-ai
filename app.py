@@ -184,9 +184,17 @@ def process_with_gemini(transcript, api_key):
     except Exception as e:
         raise Exception(f"Gemini API error: {str(e)}")
 
-# Header Section - FIXED
-st.markdown('<h1 class="main-header">🎯 MeetNotes AI</h1>', unsafe_allow_html=True)
-st.markdown('<p class="sub-header">Transform meeting conversations into structured insights and actionable tasks instantly!</p>', unsafe_allow_html=True)
+# Header Section - FIXED VISIBILITY
+st.markdown("""
+<div style="text-align: center; padding: 2rem 0;">
+    <h1 style="font-size: 3.5rem; color: #1f77b4; margin-bottom: 1rem; font-weight: bold;">
+        🎯 MeetNotes AI
+    </h1>
+    <p style="font-size: 1.3rem; color: #666; margin-bottom: 2rem;">
+        Transform meeting conversations into structured insights and actionable tasks instantly!
+    </p>
+</div>
+""", unsafe_allow_html=True)
 
 # Sidebar with enhanced design - FIXED
 with st.sidebar:
